@@ -35,6 +35,8 @@ dataset-lint lint train.jsonl --fail-on error
 dataset-lint compare train.jsonl eval.jsonl --fail-on leakage
 ```
 
+Lint findings include the original source line. Parsing and record-shape errors do not stop the rest of the file from being checked. `compare` ignores unparseable rows or rows with no usable record structure; run `lint` on each split to see validation findings. Both `response` and `output` are recognized for instruction datasets.
+
 ## Test
 
 ```bash
